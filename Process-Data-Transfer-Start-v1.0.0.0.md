@@ -12,7 +12,7 @@ It is important to differentiate between the *DSF FHIR server* and the *CDS FHIR
 
 The DIC CDS FHIR store needs to be prepared with the data-set that should be transmitted to the DMS. 
 
-To prepare your DIC CDS FHIR store manually, upload a transaction Bundle like the following examples containing a DocumentReference resource and a linked Binary or Bundle resource as attachment resource. Please replace all placeholders in the form `<REPLACE-WITH-...`>. For the placeholders concerning a UUID, please make sure to use the same placeholder inside one transaction Bundle of one project, but different UUIDs in transaction Bundles of different projects.
+To prepare your DIC CDS FHIR store manually, upload a transaction Bundle like the following examples containing a DocumentReference resource and a linked Binary or Bundle resource as attachment resource. Please replace all placeholders in the form `<REPLACE-WITH-...>`. For the placeholders concerning a UUID, please make sure to use the same placeholder inside one transaction Bundle of one project, but different UUIDs in transaction Bundles of different projects.
 
 To send the transaction Bundle to a CDS FHIR store with basic authentication, the following cURL command could be used:
 

@@ -1,11 +1,11 @@
-The data-transfer process can be used in projectathons to send data from a Data Integration Center (DIC)
+The data-transfer process can be used to send data from a Data Integration Center (DIC)
 to a Data Management Site (DMS). The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
-![Projectathon Data-Transfer: Process Figure](figures/data-transfer-v1.0.0.0.svg)
+![Data-Transfer: Process Figure](figures/data-transfer-v1.0.0.0.svg)
 
 In the following descriptions is important to differentiate between the *DSF FHIR server* and the *CDS FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the CDS FHIR store (shown as database symbol in the process figure) contains the project results (i.e. the actual data) to be transmitted. These are two different FHIR servers.
 
-The data-transfer process in `v1.0.0` is composed of 2 different subprocesses:
+The data-transfer process in `v1.0.0.0` is composed of 2 different subprocesses:
 
 
 ## Data-Transfer: Send Process
@@ -23,7 +23,7 @@ The data-transfer **send process** is used at a DIC to prepare and initiate a da
 
 ## Data-Transfer: Receive Process
 
-The data-transfer **receive process** is used at a DMS to download and store a result of a specific projectathon project from a participating DIC. This subprocess performs the following steps:
+The data-transfer **receive process** is used at a DMS to download and store a result of a specific project from a participating DIC. This subprocess performs the following steps:
 
 - During process deployment: store a public-key Bundle on the local DSF FHIR server (if not already exists) to be used by a DIC for encryption of results to be transmitted.
 - Download a data transfer Bundle from a DIC DSF FHIR server.
