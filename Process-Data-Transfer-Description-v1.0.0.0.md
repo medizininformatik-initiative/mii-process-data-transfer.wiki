@@ -1,7 +1,11 @@
 The data-transfer process can be used to send data from a Data Integration Center (DIC)
 to a Data Management Site (DMS). The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
-![Data-Transfer: Process Figure](figures/data-transfer-v1.0.0.0.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/data-transfer-v1.0.0.0-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/data-transfer-v1.0.0.0-light.svg">
+  <img alt="Data-Transfer: Process Figure" src="figures/data-transfer-v1.0.0.0-light.svg">
+</picture>
 
 In the following descriptions is important to differentiate between the *DSF FHIR server* and the *CDS FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the CDS FHIR store (shown as database symbol in the process figure) contains the project results (i.e. the actual data) to be transmitted. These are two different FHIR servers.
 
