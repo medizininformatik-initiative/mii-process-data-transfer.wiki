@@ -14,7 +14,7 @@ Deploying the data-transfer process plugin to the DSF involves copying the proce
    wget https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/download/v1.0.0.0-RC2/mii-process-data-transfer-1.0.0.0-RC2.jar
   ```
 
-  Make sure the process is readable by the bpe user or group, for example by executing:  
+- Make sure the process is readable by the bpe user or group, for example by executing:  
   
     ```
     sudo chmod 440 mii-process-data-transfer-1.0.0.0-RC2.jar
