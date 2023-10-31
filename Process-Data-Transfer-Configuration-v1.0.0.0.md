@@ -2,7 +2,7 @@ The data-transfer process can be configured using the following mandatory and op
 
 **Important:**
 
-To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/stable/maintain/configuration/bpe.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
+To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/stable/maintain/bpe/configuration.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
 
 
 ## DIC Mandatory
