@@ -1,4 +1,4 @@
-Deploying the data-transfer process plugin to the DSF involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.0.0.0-RC2](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/tag/v1.0.0.0-RC2).
+Deploying the data-transfer process plugin to the DSF involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.0.0.0](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/tag/v1.0.0.0).
 
 
 ## Prerequisites
@@ -8,17 +8,17 @@ Deploying the data-transfer process plugin to the DSF involves copying the proce
 
 ## Deployment 
 
-- Add the [mii-process-data-transfer-1.0.0.0-RC2.jar](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/download/v1.0.0.0-RC2/mii-process-data-transfer-1.0.0.0-RC2.jar) to the DSF BPE folder `/opt/bpe/process`:
+- Add the [mii-process-data-transfer-1.0.0.0.jar](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/download/v1.0.0.0/mii-process-data-transfer-1.0.0.0.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
-   wget https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/download/v1.0.0.0-RC2/mii-process-data-transfer-1.0.0.0-RC2.jar
+   wget https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/download/v1.0.0.0/mii-process-data-transfer-1.0.0.0.jar
   ```
 
 - Make sure the process is readable by the bpe user or group, for example by executing:  
   
     ```
-    sudo chmod 440 mii-process-data-transfer-1.0.0.0-RC2.jar
-    sudo chown root:bpe mii-process-data-transfer-1.0.0.0-RC2.jar
+    sudo chmod 440 mii-process-data-transfer-1.0.0.0.jar
+    sudo chown root:bpe mii-process-data-transfer-1.0.0.0.jar
     ```
     
 - Modify the process exclude config in `/opt/bpe/docker-compose.yml`
