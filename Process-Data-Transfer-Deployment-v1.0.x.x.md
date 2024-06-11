@@ -40,9 +40,9 @@ Deploying the data-transfer process plugin to the DSF involves copying the proce
 
 ## Configuration 
 
-- The configuration of the transfer-process is described [here](Process-Data-Transfer-Configuration-v1.0.0.0).
+- The configuration of the transfer-process is described [here](Process-Data-Transfer-Configuration-v1.0.x.x).
 
 
 ## Preparations & Starting the Data-Transfer Send Process
 
-- How to prepare the DIC CDS FHIR store and how to start the data-transfer send process at a DIC is described [here](Process-Data-Transfer-Start-v1.0.0.0).
+- How to prepare the DIC CDS FHIR store and how to start the data-transfer send process at a DIC is described [here](Process-Data-Transfer-Start-v1.0.x.x).

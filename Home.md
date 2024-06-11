@@ -2,10 +2,10 @@
 
 ## v1.0.x.x (DSF v1.x)
 
-- [Process Description](Process-Data-Transfer-Description-v1.0.0.0)
-- [Process Deployment](Process-Data-Transfer-Deployment-v1.0.0.0)
-- [Process Configuration](Process-Data-Transfer-Configuration-v1.0.0.0)
-- [Process Preparation & Start](Process-Data-Transfer-Start-v1.0.0.0)
+- [Process Description](Process-Data-Transfer-Description-v1.0.x.x)
+- [Process Deployment](Process-Data-Transfer-Deployment-v1.0.x.x)
+- [Process Configuration](Process-Data-Transfer-Configuration-v1.0.x.x)
+- [Process Preparation & Start](Process-Data-Transfer-Start-v1.0.x.x)
 
 
 # MII Process Data-Transfer: Archive
