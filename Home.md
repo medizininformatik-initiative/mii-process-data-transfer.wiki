@@ -1,6 +1,6 @@
 # MII Process Data-Transfer
 
-## v1.0.0.0 (DSF v1.x)
+## v1.0.x.x (DSF v1.x)
 
 - [Process Description](Process-Data-Transfer-Description-v1.0.0.0)
 - [Process Deployment](Process-Data-Transfer-Deployment-v1.0.0.0)
