@@ -1,4 +1,4 @@
-Deploying the data-transfer process plugin to the DSF involves copying the process jar-file and configuring environment variables for the business process engine (BPE). Information of fixed issues and new features see [Release Notes v1.0.1.0](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/tag/v1.0.3.0).
+Deploying the data-transfer process plugin to the DSF involves copying the process jar-file and configuring environment variables for the business process engine (BPE). For information of fixed issues and new features see [Release Notes v1.0.3.0](https://github.com/medizininformatik-initiative/mii-process-data-transfer/releases/tag/v1.0.3.0).
 
 
 ## Prerequisites
