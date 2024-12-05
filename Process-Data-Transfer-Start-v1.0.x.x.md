@@ -33,7 +33,7 @@ The individual parts of the command have the following meaning:
 - `transaction-bundle.xml` contains the corresponding Transaction Bundle resource from below
 - `<cds-fhir-base-url>` needs to be replaced with the base url of your KDS FHIR store
 
-*Notice 2: This works only if you are using a HAPI FHIR server as your DIC CDS FHIR store having set the environment variable `HAPI_FHIR_ALLOWED_BUNDLE_TYPES: COLLECTION,DOCUMENT,MESSAGE,TRANSACTION,TRANSACTIONRESPONSE,BATCH,BATCHRESPONSE,HISTORY,SEARCHSET`. If you are using a BLAZE FHIR server with Version < 0.18.2 as your DIC CDS FHIR store, you have to upload and link both resources separately. Start by uploading the attachment resource, add the returned id of the attachment resource to DocumentReference.content.attachment.url and upload the DocumentReference resource.*
+*Notice 2: This works only if you are using a HAPI FHIR server as your DIC CDS FHIR store having set the environment variable `HAPI_FHIR_ALLOWED_BUNDLE_TYPES: COLLECTION,DOCUMENT,MESSAGE,TRANSACTION,TRANSACTIONRESPONSE,BATCH,BATCHRESPONSE,HISTORY,SEARCHSET`. If you are using a Blaze FHIR server with Version < 0.18.2 as your DIC CDS FHIR store, you have to upload and link both resources separately. Start by uploading the attachment resource, add the returned id of the attachment resource to DocumentReference.content.attachment.url and upload the DocumentReference resource.*
 
 ### Decentralyzed Analysis (VHF-MI-dezentral / WE-STORM): 
 
