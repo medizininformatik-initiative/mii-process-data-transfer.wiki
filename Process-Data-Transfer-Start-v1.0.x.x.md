@@ -35,9 +35,9 @@ The individual parts of the command have the following meaning:
 
 *Notice 2: This works only if you are using a HAPI FHIR server as your DIC CDS FHIR store having set the environment variable `HAPI_FHIR_ALLOWED_BUNDLE_TYPES: COLLECTION,DOCUMENT,MESSAGE,TRANSACTION,TRANSACTIONRESPONSE,BATCH,BATCHRESPONSE,HISTORY,SEARCHSET`. If you are using a Blaze FHIR server with Version < 0.18.2 as your DIC CDS FHIR store, you have to upload and link both resources separately. Start by uploading the attachment resource, add the returned id of the attachment resource to DocumentReference.content.attachment.url and upload the DocumentReference resource.*
 
-### Decentralyzed Analysis (VHF-MI-dezentral / WE-STORM): 
+### Decentralyzed Analysis: 
 
-This transaction Bundle containing a DocumentReference resource with a linked Binary resource should be used in the projects with identifier **VHF-MI-dezentral** and **WE-STORM**.
+The following transaction Bundle shows an example FHIR Bundle resource containing a DocumentReference resource with a linked Binary resource, containing the actual data to be transfered encoded in base64 format.
 
 To encode the results in a csv- or zip-file as base64 format, the following command could be used: `base64 /path/to/file`.
 
@@ -102,11 +102,9 @@ To encode the results in a csv- or zip-file as base64 format, the following comm
 </Bundle>
 ```
   
-### Centralized Analysis (VHF-MI-2-zentral):
+### Centralized Analysis:
 
-This transaction Bundle containing a DocumentReference resource with a linked Bundle resource should be used in the project with identifier **VHF-MI-2-zentral**.
-
-_Caution: The following transaction Bundle for DIC CDS FHIR store preparation can be omitted if you are using the [script](https://github.com/medizininformatik-initiative/Projectathon7-VHF-DataExtraction) provided for data extraction, pseudonymization and data-set upload in the project **VHF-MI-2-zentral** using the option `--storebundle`._
+The following transaction Bundle shows an example FHIR Bundle resource containing a DocumentReference resource with a linked Bundle resource containing the actual data to be transfered encoded as FHIR resources.
 
 ```xml
 <Bundle xmlns="http://hl7.org/fhir">
