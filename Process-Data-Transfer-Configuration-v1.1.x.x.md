@@ -95,8 +95,8 @@ openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt -in dms_keypair.pem -out 
 - **Recommendation:** Use docker secret file to configure
 - **Example:** `/run/secrets/hospital_ca.pem`
 
-### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_DIC_FHIR_SERVER_OAUTH2_ISSUER_URL
-- **Property:** de.medizininformatik.initiative.data.transfer.dic.fhir.server.oauth2.issuer.url
+### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_DIC_FHIR_SERVER_OAUTH2_URL
+- **Property:** de.medizininformatik.initiative.data.transfer.dic.fhir.server.oauth2.url
 - **Required:** No
 - **Processes:** medizininformatik-initiativede_dataSend
 - **Description:** The base url of the oidc provider
@@ -309,8 +309,8 @@ openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt -in dms_keypair.pem -out 
 - **Recommendation:** Use docker secret file to configure
 - **Example:** `/run/secrets/hospital_ca.pem`
 
-### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_DMS_FHIR_SERVER_OAUTH2_ISSUER_URL
-- **Property:** de.medizininformatik.initiative.data.transfer.dms.fhir.server.oauth2.issuer.url
+### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_DMS_FHIR_SERVER_OAUTH2_URL
+- **Property:** de.medizininformatik.initiative.data.transfer.dms.fhir.server.oauth2.url
 - **Required:** No
 - **Processes:** medizininformatik-initiativede_dataReceive
 - **Description:** The base url of the oidc provider
