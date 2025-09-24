@@ -469,3 +469,22 @@ openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt -in dms_keypair.pem -out 
 - **Description:** Maximum period of inactivity in milliseconds between two consecutive data packets of the client and the DMS FHIR server
 - **Recommendation:** Change default value only if timeout exceptions occur
 - **Default:** `60000`
+
+
+## Both (DIC and DMS) as Needed
+
+### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_SENDERS
+- **Property:** de.medizininformatik.initiative.data.transfer.process.authorization.additionally.allowed.senders
+- **Required:** Yes
+- **Processes:** medizininformatik-initiativede_dataSend, medizininformatik-initiativede_dataReceive
+- **Description:** Adds additional allowed data-set senders to the authorization rules based on the `<consortium-identifier>|<role> definition
+- **Recommendation:** If this env variable is set, 'DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_RECEIVERS' should be set as well
+- **Example:** `nct.dkfz.de|DIC`
+
+### DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_RECEIVERS
+- **Property:** de.medizininformatik.initiative.data.transfer.process.authorization.additionally.allowed.receivers
+- **Required:** Yes
+- **Processes:** medizininformatik-initiativede_dataSend, medizininformatik-initiativede_dataReceive
+- **Description:** Adds additional allowed data-set receivers to the authorization rules based on the `<consortium-identifier>|<role> definition
+- **Recommendation:** If this env variable is set, 'DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_SENDERS' should be set as well
+- **Example:** `nct.dkfz.de|DMS`
