@@ -232,7 +232,7 @@ The individual parts of the command have the following meaning:
             <code value="message-name"/>
          </coding>
       </type>
-      <valueString value="startDataSendMii"/>
+      <valueString value="dataSendStart"/>
    </input>
    <input>
       <type>

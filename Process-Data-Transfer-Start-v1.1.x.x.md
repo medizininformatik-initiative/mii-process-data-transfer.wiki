@@ -232,7 +232,7 @@ The individual parts of the command have the following meaning:
             <code value="message-name"/>
          </coding>
       </type>
-      <valueString value="startDataSendMii"/>
+      <valueString value="dataSendStart"/>
    </input>
    <input>
       <type>
@@ -265,6 +265,31 @@ The individual parts of the command have the following meaning:
             <!-- Example: <value value="WE-STORM"/> -->
             <value value="<REPLACE-WITH-PROJECT-IDENTIFIER>"/>
       </valueIdentifier>
+   </input>
+   <!-- Optional input, if not set the default value "medizininformatik-initiative.de" is used -->
+   <!-- 
+   	  This input is only relevant if the optional ENV variables
+        DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_SENDERS and
+     	  DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_RECEIVERS
+        are set to configure process authorization and execussion in other consortia than "medizininformatik-initiative.de".
+    -->
+   <input>
+      <type>
+         <coding>
+            <system value="http://medizininformatik-initiative.de/fhir/CodeSystem/data-transfer"/>
+            <code value="consortium-identifier"/>
+         </coding>
+      </type>
+      <valueReference>
+         <type value="Organization"/>
+         <identifier>
+            <system value="http://dsf.dev/sid/organization-identifier"/>
+            <!-- Example: <value value="medizininformatik-initiative.de"/> -->
+            <!-- Example: <value value="netzwerk-universitaetsmedizin.de"/> -->
+            <!-- Example: <value value="nct.dkfz.de"/> -->
+            <value value="<REPLACE-WITH-CONSORTIUM-ORGANIZATION-IDENTIFIER>"/>
+         </identifier>
+      </valueReference>
    </input>
 </Task>
 ```
