@@ -268,9 +268,9 @@ The individual parts of the command have the following meaning:
    </input>
    <!-- Optional input, if not set the default value "medizininformatik-initiative.de" is used -->
    <!-- 
-   	  This input is only relevant if the optional ENV variables
+        This input is only relevant if the optional ENV variables
         DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_SENDERS and
-     	  DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_RECEIVERS
+        DE_MEDIZININFORMATIK_INITIATIVE_DATA_TRANSFER_PROCESS_AUTHORIZATION_ADDITIONALLY_ALLOWED_RECEIVERS
         are set to configure process authorization and execussion in other consortia than "medizininformatik-initiative.de".
     -->
    <input>
