@@ -200,7 +200,7 @@ The individual parts of the command have the following meaning:
 ```xml
 <Task xmlns="http://hl7.org/fhir">
    <meta>
-      <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-start-data-send|1.1" />
+      <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-data-send-start|1.1" />
    </meta>
    <instantiatesUri value="http://medizininformatik-initiative.de/bpe/Process/dataSend/1.1"/>
    <status value="requested" />
