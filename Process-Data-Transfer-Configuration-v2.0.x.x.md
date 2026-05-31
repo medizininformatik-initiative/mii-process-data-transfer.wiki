@@ -28,7 +28,6 @@ To receive eMail notifications, configure the [e-mail environment variables](htt
 ```
 openssl genpkey -algorithm X25519 -out dms_private_key_x25519.pem
 openssl pkey -in dms_private_key_x25519.pem -pubout -out dms_public_key_x25519.pem
-
 ```
 
 ### DE_MEDIZININFORMATIK_INITIATIVE_DMS_PRIVATE_KEY_X25519
