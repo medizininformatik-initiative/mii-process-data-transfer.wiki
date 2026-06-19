@@ -3,7 +3,7 @@ Deploying the data-transfer process plugin to the DSF involves copying the proce
 
 ## Prerequisites
 
-- A DSF installation of version 1.0.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/latest/install.html).
+- A DSF installation of version 2.0.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/latest/install.html).
 
 
 ## Deployment 
