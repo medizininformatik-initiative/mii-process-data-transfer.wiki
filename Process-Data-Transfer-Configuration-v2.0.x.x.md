@@ -2,7 +2,8 @@ The data-transfer process can be configured using the following mandatory and op
 
 **Important:**
 
-To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/operations/latest/bpe/configuration.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
+- FHIR store client configurations can now be created once and then referenced and reused in processes via their IDs.  [A guide with examples](https://dsf.dev/operations/v2.1.0/bpe/fhir-client-connections.html) is provided on the DSF BPE deployment documentation.
+- To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/operations/latest/bpe/configuration.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
 
 
 ## DIC Mandatory
